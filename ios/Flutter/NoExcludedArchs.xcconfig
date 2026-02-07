@@ -1,0 +1,3 @@
+// Overrides any EXCLUDED_ARCHS coming from Flutter/Pods for the iOS simulator.
+// Leaving this empty means: do NOT exclude arm64 for simulator builds.
+EXCLUDED_ARCHS[sdk=iphonesimulator*] =

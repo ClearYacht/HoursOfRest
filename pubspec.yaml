@@ -1,0 +1,51 @@
+name: flutter_ism_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  shared_preferences: ^2.2.3
+  smb_connect: ^0.0.9
+  uuid: ^4.5.0
+  document_scanner: any
+  google_mlkit_text_recognition: ^0.15.0
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  file_picker: ^8.0.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
+    - assets/backgrounds/
+    - assets/fonts/NotoSans-Regular.ttf
+    - assets/fonts/NotoSans-Bold.ttf
+    - assets/logos/in_out_logo.png
+    - assets/app_icons/in_out_app_icon_1024.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/clear_yacht_icon_trimmed.png"
+  remove_alpha_ios: true
