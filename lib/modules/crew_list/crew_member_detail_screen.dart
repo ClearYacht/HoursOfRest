@@ -29,6 +29,7 @@ class _CrewMemberDetailScreenState extends State<CrewMemberDetailScreen> {
   late TextEditingController _firstName;
   late TextEditingController _surname;
   late TextEditingController _nationality;
+  late TextEditingController _passportNumber;
 
   late TextEditingController _position;
   late TextEditingController _cert;
@@ -55,6 +56,9 @@ class _CrewMemberDetailScreenState extends State<CrewMemberDetailScreen> {
     _surname = TextEditingController(text: existing?.surname ?? "");
     _nationality = TextEditingController(text: existing?.nationality ?? "");
     _dateOfBirth = existing?.dateOfBirth;
+    _passportNumber = TextEditingController(
+      text: existing?.passportNumber ?? "",
+    );
     _position = TextEditingController(text: existing?.position ?? "");
     _cert = TextEditingController(text: existing?.certificateLevel ?? "");
     _notes = TextEditingController(text: existing?.notes ?? "");
@@ -77,6 +81,7 @@ class _CrewMemberDetailScreenState extends State<CrewMemberDetailScreen> {
     _surname.dispose();
     _nationality.dispose();
     _position.dispose();
+    _passportNumber.dispose();
     _cert.dispose();
     _notes.dispose();
     super.dispose();
@@ -153,6 +158,17 @@ class _CrewMemberDetailScreenState extends State<CrewMemberDetailScreen> {
               style: _valueTextStyle,
               decoration: const InputDecoration(
                 labelText: "Nationality",
+                border: OutlineInputBorder(),
+              ),
+            ),
+            const SizedBox(height: 12),
+
+            TextFormField(
+              controller: _passportNumber,
+              enabled: canEdit,
+              style: _valueTextStyle,
+              decoration: const InputDecoration(
+                labelText: "Passport number",
                 border: OutlineInputBorder(),
               ),
             ),
@@ -335,6 +351,7 @@ class _CrewMemberDetailScreenState extends State<CrewMemberDetailScreen> {
       surname: _surname.text.trim(),
       nationality: _nationality.text.trim(),
       dateOfBirth: _dateOfBirth,
+      passportNumber: _passportNumber.text.trim(),
       department: _department,
       position: _position.text.trim(),
       certificateLevel: _cert.text.trim(),

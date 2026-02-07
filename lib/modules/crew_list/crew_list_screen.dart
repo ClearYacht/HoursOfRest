@@ -7,6 +7,8 @@ import 'crew_list_repo.dart';
 import 'crew_member_detail_screen.dart';
 import 'crew_list_print_sheet.dart';
 import 'crew_list_pdf_exporter.dart';
+import '../../core/build_flags.dart';
+import '../../apps/crew_list/crew_list_settings_hub_screen.dart';
 
 class CrewListScreen extends StatefulWidget {
   const CrewListScreen({super.key});
@@ -51,21 +53,27 @@ class _CrewListScreenState extends State<CrewListScreen> {
   @override
   void initState() {
     super.initState();
-    CrewListRepo.instance.ensureSeeded();
+    // ❌ No demo seeding in CrewList app release build
   }
 
   @override
   Widget build(BuildContext context) {
     final user = CurrentUser.instance;
+    debugPrint(
+      "CrewListScreen user.role='${user.role}' displayName='${user.displayName}' tf=${BuildFlags.testFlightSingleUser}",
+    );
 
     final isCaptain = user.isCaptain;
     final isFirstOfficer = user.isFirstOfficer;
     final isHod = user.isHod;
     final isManagement = user.isManagement;
-    final canPrint = isCaptain || isFirstOfficer;
 
-    final canEdit = isCaptain || isFirstOfficer;
-    final canView = canEdit || isHod || isManagement;
+    // ✅ TestFlight single-user mode: always allow full access + printing
+    final tf = BuildFlags.testFlightSingleUser;
+
+    final canPrint = tf || isCaptain || isFirstOfficer;
+    final canEdit = tf || isCaptain || isFirstOfficer;
+    final canView = tf || canEdit || isHod || isManagement;
 
     if (!canView) {
       return Scaffold(
@@ -139,6 +147,17 @@ class _CrewListScreenState extends State<CrewListScreen> {
               ],
             ),
             actions: [
+              IconButton(
+                tooltip: "Settings",
+                icon: const Icon(Icons.settings),
+                onPressed: () {
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const CrewListSettingsHubScreen(),
+                    ),
+                  );
+                },
+              ),
               if (canPrint)
                 IconButton(
                   tooltip: "Print / Export PDF",

@@ -33,6 +33,9 @@ class CrewMember {
   final String nationality;
   final DateTime? dateOfBirth;
 
+  // NEW: passport number (for Crew List PDF)
+  final String passportNumber;
+
   final Department department;
 
   /// e.g. "Captain", "First Officer", "Chief Engineer", etc.
@@ -58,6 +61,7 @@ class CrewMember {
     required this.surname,
     required this.nationality,
     required this.dateOfBirth,
+    required this.passportNumber,
     required this.department,
     required this.position,
     required this.certificateLevel,
@@ -83,6 +87,7 @@ class CrewMember {
     String? surname,
     String? nationality,
     DateTime? dateOfBirth,
+    String? passportNumber,
     bool clearDateOfBirth = false, // NEW helper for nullable field
     Department? department,
     String? position,
@@ -100,6 +105,7 @@ class CrewMember {
       surname: surname ?? this.surname,
       nationality: nationality ?? this.nationality,
       dateOfBirth: clearDateOfBirth ? null : (dateOfBirth ?? this.dateOfBirth),
+      passportNumber: passportNumber ?? this.passportNumber,
       department: department ?? this.department,
       position: position ?? this.position,
       certificateLevel: certificateLevel ?? this.certificateLevel,

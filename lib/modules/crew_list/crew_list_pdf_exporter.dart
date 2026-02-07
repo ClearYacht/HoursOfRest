@@ -13,7 +13,6 @@ import 'crew_list_models.dart';
 import 'crew_list_print_sheet.dart';
 import 'crew_list_repo.dart';
 import 'crew_list_template_repo.dart';
-import '../certificates/certificates_repo.dart';
 import '../../core/boat_artwork/boat_artwork_repo.dart';
 import '../../core/signatures/signature_repo.dart';
 import '../../core/current_user.dart';
@@ -35,21 +34,21 @@ class CrewListPdfExporter {
 
   static const int _maxSignatureBytes = 2 * 1024 * 1024; // 2MB
 
-  // Clear Yacht app logo (asset) for PDF footer
-  static pw.ImageProvider? _cachedClearYachtLogo;
+  // Crew List app logo (asset) for PDF footer
+  static pw.ImageProvider? _cachedCrewListLogo;
 
-  static Future<pw.ImageProvider?> _loadClearYachtLogoProvider() async {
-    if (_cachedClearYachtLogo != null) return _cachedClearYachtLogo;
+  static Future<pw.ImageProvider?> _loadCrewListLogoProvider() async {
+    if (_cachedCrewListLogo != null) return _cachedCrewListLogo;
 
     try {
       final data = await rootBundle.load(
-        'assets/icon/clear_yacht_icon_trimmed.png',
+        'assets/app_icons/crew_list_app_icon.png',
       );
       final bytes = data.buffer.asUint8List();
       if (bytes.isEmpty) return null;
 
-      _cachedClearYachtLogo = pw.MemoryImage(bytes);
-      return _cachedClearYachtLogo;
+      _cachedCrewListLogo = pw.MemoryImage(bytes);
+      return _cachedCrewListLogo;
     } catch (_) {
       return null;
     }
@@ -173,7 +172,7 @@ class CrewListPdfExporter {
       BoatArtworkRepo.instance.nameArtworkPath,
       maxBytes: _maxBoatArtworkBytes,
     );
-    final clearYachtLogo = await _loadClearYachtLogoProvider();
+    final crewListLogo = await _loadCrewListLogoProvider();
 
     final user = CurrentUser.instance;
     final canSignCrewList = user.isCaptain || user.isFirstOfficer;
@@ -209,7 +208,7 @@ class CrewListPdfExporter {
       pageFormat: PdfPageFormat.a4,
       boatLogo: boatLogo,
       boatNameArtwork: boatNameArtwork,
-      clearYachtLogo: clearYachtLogo,
+      crewListLogo: crewListLogo,
       signerSignature: signerSignature,
       signerName: signerName,
       signerLabel: signerLabel,
@@ -267,7 +266,7 @@ class CrewListPdfExporter {
     required PdfPageFormat pageFormat,
     required pw.ImageProvider? boatLogo,
     required pw.ImageProvider? boatNameArtwork,
-    required pw.ImageProvider? clearYachtLogo,
+    required pw.ImageProvider? crewListLogo,
     required pw.ImageProvider? signerSignature,
     required String signerName,
     required String signerLabel,
@@ -283,7 +282,7 @@ class CrewListPdfExporter {
         pageFormat: pageFormat,
         boatLogo: boatLogo,
         boatNameArtwork: boatNameArtwork,
-        clearYachtLogo: clearYachtLogo,
+        crewListLogo: crewListLogo,
         signerSignature: signerSignature,
         signerName: signerName,
         signerLabel: signerLabel,
@@ -309,7 +308,7 @@ class CrewListPdfExporter {
         pageFormat: pageFormat,
         boatLogo: boatLogo,
         boatNameArtwork: boatNameArtwork,
-        clearYachtLogo: clearYachtLogo,
+        crewListLogo: crewListLogo,
         signerSignature: signerSignature,
         signerName: signerName,
         signerLabel: signerLabel,
@@ -330,7 +329,7 @@ class CrewListPdfExporter {
           pageFormat: pageFormat,
           boatLogo: boatLogo,
           boatNameArtwork: boatNameArtwork,
-          clearYachtLogo: clearYachtLogo,
+          crewListLogo: crewListLogo,
           signerSignature: signerSignature,
           signerName: signerName,
           signerLabel: signerLabel,
@@ -347,7 +346,7 @@ class CrewListPdfExporter {
         pageFormat: pageFormat,
         boatLogo: boatLogo,
         boatNameArtwork: boatNameArtwork,
-        clearYachtLogo: clearYachtLogo,
+        crewListLogo: crewListLogo,
         signerSignature: signerSignature,
         signerName: signerName,
         signerLabel: signerLabel,
@@ -369,7 +368,7 @@ class CrewListPdfExporter {
         pageFormat: pageFormat,
         boatLogo: boatLogo,
         boatNameArtwork: boatNameArtwork,
-        clearYachtLogo: clearYachtLogo,
+        crewListLogo: crewListLogo,
         signerSignature: signerSignature,
         signerName: signerName,
         signerLabel: signerLabel,
@@ -386,7 +385,7 @@ class CrewListPdfExporter {
         pageFormat: pageFormat,
         boatLogo: boatLogo,
         boatNameArtwork: boatNameArtwork,
-        clearYachtLogo: clearYachtLogo,
+        crewListLogo: crewListLogo,
         signerSignature: signerSignature,
         signerName: signerName,
         signerLabel: signerLabel,
@@ -407,7 +406,7 @@ class CrewListPdfExporter {
     required PdfPageFormat pageFormat,
     required pw.ImageProvider? boatLogo,
     required pw.ImageProvider? boatNameArtwork,
-    required pw.ImageProvider? clearYachtLogo,
+    required pw.ImageProvider? crewListLogo,
     required pw.ImageProvider? signerSignature,
     required String signerName,
     required String signerLabel,
@@ -422,7 +421,7 @@ class CrewListPdfExporter {
       pw.MultiPage(
         pageFormat: pageFormat,
         margin: const pw.EdgeInsets.fromLTRB(24, 22, 24, 22),
-        footer: (_) => _clearYachtFooter(clearYachtLogo: clearYachtLogo),
+        footer: (_) => _crewListFooter(crewListLogo: crewListLogo),
         build: (_) => [
           _pdfHeader(boatLogo: boatLogo, boatNameArtwork: boatNameArtwork),
           pw.SizedBox(height: 10),
@@ -621,29 +620,6 @@ class CrewListPdfExporter {
   }
 
   // ---------------------------------------------------------------------------
-  // CLEAR YACHT MARK (small placeholder logo in footer)
-  // ---------------------------------------------------------------------------
-  static pw.Widget _clearYachtMark() {
-    return pw.Container(
-      width: 14,
-      height: 14,
-      decoration: pw.BoxDecoration(
-        color: PdfColors.grey700,
-        borderRadius: pw.BorderRadius.circular(4),
-      ),
-      alignment: pw.Alignment.center,
-      child: pw.Text(
-        "CY",
-        style: pw.TextStyle(
-          fontSize: 7,
-          fontWeight: pw.FontWeight.bold,
-          color: PdfColors.white,
-        ),
-      ),
-    );
-  }
-
-  // ---------------------------------------------------------------------------
   // TEMPLATE PDF
   // ---------------------------------------------------------------------------
   static Future<Uint8List> _buildTemplatePdf({
@@ -653,7 +629,7 @@ class CrewListPdfExporter {
     required PdfPageFormat pageFormat,
     required pw.ImageProvider? boatLogo,
     required pw.ImageProvider? boatNameArtwork,
-    required pw.ImageProvider? clearYachtLogo,
+    required pw.ImageProvider? crewListLogo,
     required pw.ImageProvider? signerSignature,
     required String signerName,
     required String signerLabel,
@@ -674,7 +650,7 @@ class CrewListPdfExporter {
             child: pw.Image(templateImage, fit: pw.BoxFit.cover),
           ),
         ),
-        footer: (_) => _clearYachtFooter(clearYachtLogo: clearYachtLogo),
+        footer: (_) => _crewListFooter(crewListLogo: crewListLogo),
         build: (_) => [
           _pdfHeader(boatLogo: boatLogo, boatNameArtwork: boatNameArtwork),
           pw.SizedBox(height: 10),
@@ -837,22 +813,16 @@ class CrewListPdfExporter {
   }
 
   static String _passportNumberForCrewMember(CrewMember c) {
-    final byId = CertificatesRepo.instance.passportNumberForCrewId(c.id).trim();
-    if (byId.isNotEmpty) return byId;
-
-    return CertificatesRepo.instance
-        .passportNumberForCrewName(c.fullName)
-        .trim();
+    // Crew List TestFlight app: passport number is stored on the crew record itself.
+    return c.passportNumber.trim();
   }
 
   // ---------------------------------------------------------------------------
   // FOOTER
   // ---------------------------------------------------------------------------
-  static pw.Widget _clearYachtFooter({
-    required pw.ImageProvider? clearYachtLogo,
-  }) {
+  static pw.Widget _crewListFooter({required pw.ImageProvider? crewListLogo}) {
     return pw.Container(
-      margin: const pw.EdgeInsets.only(top: 10),
+      margin: const pw.EdgeInsets.only(top: 12),
       padding: const pw.EdgeInsets.only(top: 6),
       decoration: const pw.BoxDecoration(
         border: pw.Border(
@@ -860,19 +830,18 @@ class CrewListPdfExporter {
         ),
       ),
       child: pw.Row(
+        mainAxisAlignment: pw.MainAxisAlignment.center,
         children: [
-          if (clearYachtLogo != null)
+          if (crewListLogo != null)
             pw.Image(
-              clearYachtLogo,
-              width: 14,
-              height: 14,
+              crewListLogo,
+              width: 16,
+              height: 16,
               fit: pw.BoxFit.contain,
-            )
-          else
-            _clearYachtMark(),
+            ),
           pw.SizedBox(width: 6),
           pw.Text(
-            "Built by Clear Yacht",
+            "Generated by CrewList",
             style: const pw.TextStyle(fontSize: 9, color: PdfColors.grey700),
           ),
         ],

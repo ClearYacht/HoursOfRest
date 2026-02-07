@@ -1,6 +1,7 @@
 // lib/core/current_user.dart
 
 import '../modules/crew_list/crew_list_models.dart';
+import 'build_flags.dart';
 
 class CurrentUser {
   CurrentUser._();
@@ -38,4 +39,15 @@ class CurrentUser {
 
   // Verify: Captain/FO; and HOD for department-specific certs.
   bool get canVerifyCertificates => isCaptain || isFirstOfficer || isHod;
+
+  /// TestFlight single-user mode: force a stable single user identity.
+  /// Call this once during app startup (e.g. in main.dart init).
+  void ensureDemoUser() {
+    if (!BuildFlags.testFlightSingleUser) return;
+
+    // One-user TestFlight build: no roles/approvals logic should matter.
+    role = "Captain"; // keeps access to captain-only areas if any remain
+    displayName = "Demo User"; // shows in signature settings + PDFs
+    department = null; // avoid HOD scoping side-effects
+  }
 }

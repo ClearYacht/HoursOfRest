@@ -3,6 +3,8 @@ import '../core/current_user.dart';
 import '../modules/crew_list/crew_list_repo.dart';
 import '../modules/crew_list/crew_list_models.dart';
 import 'dashboard_screen.dart';
+import '../core/build_flags.dart';
+import '../core/demo/demo_lock.dart';
 
 void applyRoleDepartmentScope() {
   final user = CurrentUser.instance;

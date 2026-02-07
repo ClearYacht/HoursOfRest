@@ -43,9 +43,10 @@ flutter:
     - assets/fonts/NotoSans-Bold.ttf
     - assets/logos/in_out_logo.png
     - assets/app_icons/in_out_app_icon_1024.png
+    - assets/app_icons/crew_list_app_icon.png
 
 flutter_icons:
   android: true
   ios: true
-  image_path: "assets/icon/clear_yacht_icon_trimmed.png"
+  image_path: "assets/app_icons/crew_list_app_icon.png"
   remove_alpha_ios: true

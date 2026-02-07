@@ -12,6 +12,8 @@ import 'core/global_chart_background.dart';
 import 'core/boat_artwork/boat_artwork_repo.dart';
 import 'core/current_user.dart';
 import 'core/notifications/notification_store.dart';
+import 'modules/crew_list/crew_list_screen.dart';
+import 'core/build_flags.dart';
 
 // DEV toggle: set true only when you want to skip onboarding steps during testing.
 // Keeping it top-level avoids analyzer "dead_code" warnings.
@@ -71,6 +73,11 @@ class _ISMAppState extends State<ISMApp> {
 
     // If your CurrentUser already has a crewId field, prefer it.
     // If not, fall back to matching by displayName.
+    if (BuildFlags.testFlightSingleUser) {
+      CurrentUser.instance.role = "Captain";
+      CurrentUser.instance.displayName = "Demo User";
+      CurrentUser.instance.department = null;
+    }
     try {
       final dynamic u = user;
       final String? direct = u.crewId as String?;
@@ -93,6 +100,17 @@ class _ISMAppState extends State<ISMApp> {
   Future<void> _initialiseOnce() async {
     if (_initStarted) return;
     _initStarted = true;
+
+    CurrentUser.instance.ensureDemoUser();
+
+    // TestFlight single-user build: skip modules not needed for Crew List demo.
+    if (BuildFlags.testFlightSingleUser) {
+      await BoatArtworkRepo.instance.load();
+      CrewListRepo.instance
+          .ensureSeeded(); // or comment this out if you want empty by default
+      debugPrint("✅ TestFlight single-user init complete (Crew List only)");
+      return;
+    }
 
     try {
       // 1) Notifications (plugin) — do not run before runApp on iOS cold start
@@ -258,7 +276,9 @@ class _ISMAppState extends State<ISMApp> {
         if (child == null) return const SizedBox.shrink();
         return GlobalChartBackground(child: child);
       },
-      home: const RoleSelectionScreen(),
+      home: BuildFlags.testFlightSingleUser
+          ? const CrewListScreen()
+          : const RoleSelectionScreen(),
     );
   }
 }
