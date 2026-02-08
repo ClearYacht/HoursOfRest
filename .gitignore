@@ -43,3 +43,21 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Flutter build outputs
+build/
+
+# iOS/Xcode ephemeral
+ios/build/
+ios/XCBuildData/
+ios/Flutter/ephemeral/
+ios/.symlinks/
+ios/Pods/
+
+# macOS ephemeral
+macos/Flutter/ephemeral/
+
+# Xcode user data
+**/*.xcuserdatad/
+**/*.xccheckout
+**/*.xcscmblueprint

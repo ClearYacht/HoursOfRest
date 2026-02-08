@@ -1,0 +1,5 @@
+#include "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug-hoursofrest.xcconfig"
+#include "Flutter/Debug.xcconfig"
+
+FLUTTER_TARGET=lib/apps/hours_of_rest/main_hours_of_rest.dart
+FLUTTER_BUILD_MODE=debug

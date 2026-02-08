@@ -7,20 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0C9FDDD12F37C1A5002EC66C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
-		0C9FDDD22F37C1A5002EC66C /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
-		0C9FDDD42F37C1A5002EC66C /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 830CE14BA3F686CE87CDC788 /* Pods_Runner.framework */; };
-		0C9FDDD62F37C1A5002EC66C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
-		0C9FDDD72F37C1A5002EC66C /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
-		0C9FDDD82F37C1A5002EC66C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
-		0C9FDDD92F37C1A5002EC66C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
+		0C425D292F391F6A0006EC3E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
+		73FEE110942AD15A87205533 /* libPods-Runner.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AF751293585E5D35B8A7EEB /* libPods-Runner.a */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
+		913D931BCAB4798D6B1D97A6 /* libPods-RunnerTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B3F9AB7EB8AF1C9E0065361 /* libPods-RunnerTests.a */; };
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
-		CBF7AD682A5DEB4CCAE19368 /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 830CE14BA3F686CE87CDC788 /* Pods_Runner.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,16 +29,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		0C9FDDDA2F37C1A5002EC66C /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		9705A1C41CF9048500538489 /* Embed Frameworks */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -57,20 +42,113 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		07FD95254CB4EA7E9BCA34CC /* Pods-Runner.release-inout.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release-inout.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release-inout.xcconfig"; sourceTree = "<group>"; };
-		0C9FDDE32F37C1A5002EC66C /* Crew List.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Crew List.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B3F9AB7EB8AF1C9E0065361 /* libPods-RunnerTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-RunnerTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		0C9FDDE42F37C1A5002EC66C /* Runner copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Runner copy-Info.plist"; path = "/Users/hyc/development/ISM APP/flutter_ism_app/ios/Runner copy-Info.plist"; sourceTree = "<absolute>"; };
+		0CD686712F38E568001F7409 /* PROJECT@v11_mod=97011c44d81a3e1f458487b940654f7d_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "PROJECT@v11_mod=97011c44d81a3e1f458487b940654f7d_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json"; sourceTree = "<group>"; };
+		0CD686722F38E568001F7409 /* PROJECT@v11_mod=dc25d1525f84d69fa938d548a7af8248_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "PROJECT@v11_mod=dc25d1525f84d69fa938d548a7af8248_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json"; sourceTree = "<group>"; };
+		0CD686742F38E568001F7409 /* TARGET@v11_hash=0b822471467af308792178843d20e310-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=0b822471467af308792178843d20e310-json"; sourceTree = "<group>"; };
+		0CD686752F38E568001F7409 /* TARGET@v11_hash=1ae369a30db21e8ae8295b7bfe29eba2-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=1ae369a30db21e8ae8295b7bfe29eba2-json"; sourceTree = "<group>"; };
+		0CD686762F38E568001F7409 /* TARGET@v11_hash=2bd0cd807b6b55f221f52256e248fc31-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=2bd0cd807b6b55f221f52256e248fc31-json"; sourceTree = "<group>"; };
+		0CD686772F38E568001F7409 /* TARGET@v11_hash=2fd21401b1d32812ea22f4195f4b338d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=2fd21401b1d32812ea22f4195f4b338d-json"; sourceTree = "<group>"; };
+		0CD686782F38E568001F7409 /* TARGET@v11_hash=3ab8d399daae3ddb525bcdfcdfcf973c-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=3ab8d399daae3ddb525bcdfcdfcf973c-json"; sourceTree = "<group>"; };
+		0CD686792F38E568001F7409 /* TARGET@v11_hash=3ae39e6400aace30c222a5c4ca599ec7-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=3ae39e6400aace30c222a5c4ca599ec7-json"; sourceTree = "<group>"; };
+		0CD6867A2F38E568001F7409 /* TARGET@v11_hash=3e1ee28443e58a196370fb4c648dd2b7-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=3e1ee28443e58a196370fb4c648dd2b7-json"; sourceTree = "<group>"; };
+		0CD6867B2F38E568001F7409 /* TARGET@v11_hash=3f0c4965ae3a02b99184d701fa58d7b5-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=3f0c4965ae3a02b99184d701fa58d7b5-json"; sourceTree = "<group>"; };
+		0CD6867C2F38E568001F7409 /* TARGET@v11_hash=4a30bc4c45e19c899c48eca85c0fdf44-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=4a30bc4c45e19c899c48eca85c0fdf44-json"; sourceTree = "<group>"; };
+		0CD6867D2F38E568001F7409 /* TARGET@v11_hash=4a604d23b2635c7d873935b9f5fd2711-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=4a604d23b2635c7d873935b9f5fd2711-json"; sourceTree = "<group>"; };
+		0CD6867E2F38E568001F7409 /* TARGET@v11_hash=4cb91e4d5e9418f97ad0ed2e6209f781-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=4cb91e4d5e9418f97ad0ed2e6209f781-json"; sourceTree = "<group>"; };
+		0CD6867F2F38E568001F7409 /* TARGET@v11_hash=5f9a9aaf43211d9a7da51cc1067c6f4b-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=5f9a9aaf43211d9a7da51cc1067c6f4b-json"; sourceTree = "<group>"; };
+		0CD686802F38E568001F7409 /* TARGET@v11_hash=6bb103db3e928eccac182af4c7de85c2-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=6bb103db3e928eccac182af4c7de85c2-json"; sourceTree = "<group>"; };
+		0CD686812F38E568001F7409 /* TARGET@v11_hash=6beb964e80f16ab56bf18f5805f72c4d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=6beb964e80f16ab56bf18f5805f72c4d-json"; sourceTree = "<group>"; };
+		0CD686822F38E568001F7409 /* TARGET@v11_hash=6c10c5e2879632899fe816b1ef765664-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=6c10c5e2879632899fe816b1ef765664-json"; sourceTree = "<group>"; };
+		0CD686832F38E568001F7409 /* TARGET@v11_hash=6faa2d01288f3672aef9717a15706a5d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=6faa2d01288f3672aef9717a15706a5d-json"; sourceTree = "<group>"; };
+		0CD686842F38E568001F7409 /* TARGET@v11_hash=07b35155e66c21e1e0644966a46837f8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=07b35155e66c21e1e0644966a46837f8-json"; sourceTree = "<group>"; };
+		0CD686852F38E568001F7409 /* TARGET@v11_hash=7cd0f373abe2de32600ec5ad67f8397f-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=7cd0f373abe2de32600ec5ad67f8397f-json"; sourceTree = "<group>"; };
+		0CD686862F38E568001F7409 /* TARGET@v11_hash=8ab688129942b839e791eaa856d115fb-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=8ab688129942b839e791eaa856d115fb-json"; sourceTree = "<group>"; };
+		0CD686872F38E568001F7409 /* TARGET@v11_hash=9cdcc072b9ff9cb1c260e013f6e61a0e-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=9cdcc072b9ff9cb1c260e013f6e61a0e-json"; sourceTree = "<group>"; };
+		0CD686882F38E568001F7409 /* TARGET@v11_hash=9deecaf591b1b393687ab8846bea3322-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=9deecaf591b1b393687ab8846bea3322-json"; sourceTree = "<group>"; };
+		0CD686892F38E568001F7409 /* TARGET@v11_hash=10a161ad6c17a739a587303b53790846-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=10a161ad6c17a739a587303b53790846-json"; sourceTree = "<group>"; };
+		0CD6868A2F38E568001F7409 /* TARGET@v11_hash=13c35ef00f289f28d376d48d595a3ee8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=13c35ef00f289f28d376d48d595a3ee8-json"; sourceTree = "<group>"; };
+		0CD6868B2F38E568001F7409 /* TARGET@v11_hash=18aa699295304a080b1fcf5f57eae491-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=18aa699295304a080b1fcf5f57eae491-json"; sourceTree = "<group>"; };
+		0CD6868C2F38E568001F7409 /* TARGET@v11_hash=28ae43ab11425c5f0e294f0b16b8e7ce-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=28ae43ab11425c5f0e294f0b16b8e7ce-json"; sourceTree = "<group>"; };
+		0CD6868D2F38E568001F7409 /* TARGET@v11_hash=38a9adc39b37bbc8f7924cd000be5899-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=38a9adc39b37bbc8f7924cd000be5899-json"; sourceTree = "<group>"; };
+		0CD6868E2F38E568001F7409 /* TARGET@v11_hash=45cd7ba34ca9128a9156148ad4c27c8c-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=45cd7ba34ca9128a9156148ad4c27c8c-json"; sourceTree = "<group>"; };
+		0CD6868F2F38E568001F7409 /* TARGET@v11_hash=55b964b35187e79f954c003a8b819e24-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=55b964b35187e79f954c003a8b819e24-json"; sourceTree = "<group>"; };
+		0CD686902F38E568001F7409 /* TARGET@v11_hash=61c844b3a26ee10e66e4b7c3f88fb116-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=61c844b3a26ee10e66e4b7c3f88fb116-json"; sourceTree = "<group>"; };
+		0CD686912F38E568001F7409 /* TARGET@v11_hash=71a4aa7a3a7823a532da89636ff10b82-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=71a4aa7a3a7823a532da89636ff10b82-json"; sourceTree = "<group>"; };
+		0CD686922F38E568001F7409 /* TARGET@v11_hash=302f6447a1e8e537743d30d71e1be1b4-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=302f6447a1e8e537743d30d71e1be1b4-json"; sourceTree = "<group>"; };
+		0CD686932F38E568001F7409 /* TARGET@v11_hash=313b033a8e99a6e802964d0d0315dc3b-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=313b033a8e99a6e802964d0d0315dc3b-json"; sourceTree = "<group>"; };
+		0CD686942F38E568001F7409 /* TARGET@v11_hash=317d87c55012660d8cd939f7af5c8936-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=317d87c55012660d8cd939f7af5c8936-json"; sourceTree = "<group>"; };
+		0CD686952F38E568001F7409 /* TARGET@v11_hash=321e48eb05ebad0b5e5334f953feba68-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=321e48eb05ebad0b5e5334f953feba68-json"; sourceTree = "<group>"; };
+		0CD686962F38E568001F7409 /* TARGET@v11_hash=472e854538cd4cd21c9063071c3354ed-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=472e854538cd4cd21c9063071c3354ed-json"; sourceTree = "<group>"; };
+		0CD686972F38E568001F7409 /* TARGET@v11_hash=548a234bfa79a342bc865fc773a67eb0-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=548a234bfa79a342bc865fc773a67eb0-json"; sourceTree = "<group>"; };
+		0CD686982F38E568001F7409 /* TARGET@v11_hash=762d7107164948876517129d07604891-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=762d7107164948876517129d07604891-json"; sourceTree = "<group>"; };
+		0CD686992F38E568001F7409 /* TARGET@v11_hash=920a08c650c6195f448c335a8d80a01f-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=920a08c650c6195f448c335a8d80a01f-json"; sourceTree = "<group>"; };
+		0CD6869A2F38E568001F7409 /* TARGET@v11_hash=26941cd4c752237ad0d79d213f6dce7d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=26941cd4c752237ad0d79d213f6dce7d-json"; sourceTree = "<group>"; };
+		0CD6869B2F38E568001F7409 /* TARGET@v11_hash=48011c9f18ff5bc47f89c790f2f9477d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=48011c9f18ff5bc47f89c790f2f9477d-json"; sourceTree = "<group>"; };
+		0CD6869C2F38E568001F7409 /* TARGET@v11_hash=98121cac0d58a2b55c42da8264483195-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=98121cac0d58a2b55c42da8264483195-json"; sourceTree = "<group>"; };
+		0CD6869D2F38E568001F7409 /* TARGET@v11_hash=463844f1046b4d807a71520a12afa0de-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=463844f1046b4d807a71520a12afa0de-json"; sourceTree = "<group>"; };
+		0CD6869E2F38E568001F7409 /* TARGET@v11_hash=612882b997e49ea2058837340a0d64be-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=612882b997e49ea2058837340a0d64be-json"; sourceTree = "<group>"; };
+		0CD6869F2F38E568001F7409 /* TARGET@v11_hash=1681498a92b960432161d52d71fa72b6-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=1681498a92b960432161d52d71fa72b6-json"; sourceTree = "<group>"; };
+		0CD686A02F38E568001F7409 /* TARGET@v11_hash=8496013b92fad36a8a798ae2e029d796-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=8496013b92fad36a8a798ae2e029d796-json"; sourceTree = "<group>"; };
+		0CD686A12F38E568001F7409 /* TARGET@v11_hash=8714566fc9edbd9b6015211931843cee-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=8714566fc9edbd9b6015211931843cee-json"; sourceTree = "<group>"; };
+		0CD686A22F38E568001F7409 /* TARGET@v11_hash=9461052e6fe3612a8cc01fb025d1e451-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=9461052e6fe3612a8cc01fb025d1e451-json"; sourceTree = "<group>"; };
+		0CD686A32F38E568001F7409 /* TARGET@v11_hash=88958880b9441baf0c0f4c815274b5a7-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=88958880b9441baf0c0f4c815274b5a7-json"; sourceTree = "<group>"; };
+		0CD686A42F38E568001F7409 /* TARGET@v11_hash=393130966415515dfcdf5c5798fabcd8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=393130966415515dfcdf5c5798fabcd8-json"; sourceTree = "<group>"; };
+		0CD686A52F38E568001F7409 /* TARGET@v11_hash=a1f4e3bb8090d18442911c2477b4a613-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=a1f4e3bb8090d18442911c2477b4a613-json"; sourceTree = "<group>"; };
+		0CD686A62F38E568001F7409 /* TARGET@v11_hash=a2c19737e7f6fbd1ffb5abc4a3251c5a-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=a2c19737e7f6fbd1ffb5abc4a3251c5a-json"; sourceTree = "<group>"; };
+		0CD686A72F38E568001F7409 /* TARGET@v11_hash=a429091e372a1e1b618bbf554d5980d9-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=a429091e372a1e1b618bbf554d5980d9-json"; sourceTree = "<group>"; };
+		0CD686A82F38E568001F7409 /* TARGET@v11_hash=a265467302d9a4b1478da66ef58eae30-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=a265467302d9a4b1478da66ef58eae30-json"; sourceTree = "<group>"; };
+		0CD686A92F38E568001F7409 /* TARGET@v11_hash=ab562de715893ab8ccf6359fb7319189-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ab562de715893ab8ccf6359fb7319189-json"; sourceTree = "<group>"; };
+		0CD686AA2F38E568001F7409 /* TARGET@v11_hash=ad3ece9fa29482914c21e6734067a08b-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ad3ece9fa29482914c21e6734067a08b-json"; sourceTree = "<group>"; };
+		0CD686AB2F38E568001F7409 /* TARGET@v11_hash=ad898f9a7aef1111414fa0c253c67be8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ad898f9a7aef1111414fa0c253c67be8-json"; sourceTree = "<group>"; };
+		0CD686AC2F38E568001F7409 /* TARGET@v11_hash=b19f560f93ea29d5d69ecf079bc48064-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=b19f560f93ea29d5d69ecf079bc48064-json"; sourceTree = "<group>"; };
+		0CD686AD2F38E568001F7409 /* TARGET@v11_hash=ba584d0ed53d9f73ad83c0cc777fbf03-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ba584d0ed53d9f73ad83c0cc777fbf03-json"; sourceTree = "<group>"; };
+		0CD686AE2F38E568001F7409 /* TARGET@v11_hash=bb235a3f105349e7d55173299244ca0d-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=bb235a3f105349e7d55173299244ca0d-json"; sourceTree = "<group>"; };
+		0CD686AF2F38E568001F7409 /* TARGET@v11_hash=c0dd664f884891ac5b335170434f0a2c-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=c0dd664f884891ac5b335170434f0a2c-json"; sourceTree = "<group>"; };
+		0CD686B02F38E568001F7409 /* TARGET@v11_hash=c1b9fdf3cde846baf74cf1d9b84944a0-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=c1b9fdf3cde846baf74cf1d9b84944a0-json"; sourceTree = "<group>"; };
+		0CD686B12F38E568001F7409 /* TARGET@v11_hash=c3b14fd9ecb0e4ed7f9c93466c3bca2b-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=c3b14fd9ecb0e4ed7f9c93466c3bca2b-json"; sourceTree = "<group>"; };
+		0CD686B22F38E568001F7409 /* TARGET@v11_hash=c2263d47389643da390c8beacb5c526c-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=c2263d47389643da390c8beacb5c526c-json"; sourceTree = "<group>"; };
+		0CD686B32F38E568001F7409 /* TARGET@v11_hash=cb38b768f90296109ec8b2abec7c4ae2-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=cb38b768f90296109ec8b2abec7c4ae2-json"; sourceTree = "<group>"; };
+		0CD686B42F38E568001F7409 /* TARGET@v11_hash=cf7c8510c8f53fd09264fd14562786fa-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=cf7c8510c8f53fd09264fd14562786fa-json"; sourceTree = "<group>"; };
+		0CD686B52F38E568001F7409 /* TARGET@v11_hash=d9ab821a4f51b84878490ceae0c91bcc-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d9ab821a4f51b84878490ceae0c91bcc-json"; sourceTree = "<group>"; };
+		0CD686B62F38E568001F7409 /* TARGET@v11_hash=d9bce19714d821229a4063d37908deae-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d9bce19714d821229a4063d37908deae-json"; sourceTree = "<group>"; };
+		0CD686B72F38E568001F7409 /* TARGET@v11_hash=d96da88211d7b812b5984d17d6c2d14e-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d96da88211d7b812b5984d17d6c2d14e-json"; sourceTree = "<group>"; };
+		0CD686B82F38E568001F7409 /* TARGET@v11_hash=d209d27c1302c650bf56fdf4a45f6aa8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d209d27c1302c650bf56fdf4a45f6aa8-json"; sourceTree = "<group>"; };
+		0CD686B92F38E568001F7409 /* TARGET@v11_hash=d6308edf76078cc054aacae7b8572bf2-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d6308edf76078cc054aacae7b8572bf2-json"; sourceTree = "<group>"; };
+		0CD686BA2F38E568001F7409 /* TARGET@v11_hash=d6209341b2be5263771a0589806bd6b2-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=d6209341b2be5263771a0589806bd6b2-json"; sourceTree = "<group>"; };
+		0CD686BB2F38E568001F7409 /* TARGET@v11_hash=e3a2a4c6b6da0b12c8c51ad073e3a48b-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=e3a2a4c6b6da0b12c8c51ad073e3a48b-json"; sourceTree = "<group>"; };
+		0CD686BC2F38E568001F7409 /* TARGET@v11_hash=e51279b304ddbe239d623e56742481e5-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=e51279b304ddbe239d623e56742481e5-json"; sourceTree = "<group>"; };
+		0CD686BD2F38E568001F7409 /* TARGET@v11_hash=ed0181813d6beef1e23c6ab2f0c3c4d8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ed0181813d6beef1e23c6ab2f0c3c4d8-json"; sourceTree = "<group>"; };
+		0CD686BE2F38E568001F7409 /* TARGET@v11_hash=ef23404e0e9397335c180f23ce206d69-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ef23404e0e9397335c180f23ce206d69-json"; sourceTree = "<group>"; };
+		0CD686BF2F38E568001F7409 /* TARGET@v11_hash=ef73819ebf2bb029524ede67ada158da-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=ef73819ebf2bb029524ede67ada158da-json"; sourceTree = "<group>"; };
+		0CD686C02F38E568001F7409 /* TARGET@v11_hash=f6ac820ec609ec6e1435af3579cc1083-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f6ac820ec609ec6e1435af3579cc1083-json"; sourceTree = "<group>"; };
+		0CD686C12F38E568001F7409 /* TARGET@v11_hash=f6f5c796779f95bb95ac278f4c6d68d6-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f6f5c796779f95bb95ac278f4c6d68d6-json"; sourceTree = "<group>"; };
+		0CD686C22F38E568001F7409 /* TARGET@v11_hash=f8b0fc5fe02de6b326d02abcb20e3de7-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f8b0fc5fe02de6b326d02abcb20e3de7-json"; sourceTree = "<group>"; };
+		0CD686C32F38E568001F7409 /* TARGET@v11_hash=f777c1e86ac5a776d1b9eda5cc5b172f-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f777c1e86ac5a776d1b9eda5cc5b172f-json"; sourceTree = "<group>"; };
+		0CD686C42F38E568001F7409 /* TARGET@v11_hash=f20456bd36aeabf5beb4767295f56270-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f20456bd36aeabf5beb4767295f56270-json"; sourceTree = "<group>"; };
+		0CD686C52F38E568001F7409 /* TARGET@v11_hash=f69686c3ad0434038a829b3fdc7c0c45-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=f69686c3ad0434038a829b3fdc7c0c45-json"; sourceTree = "<group>"; };
+		0CD686C62F38E568001F7409 /* TARGET@v11_hash=fb03281c8d5b0fec5033bfdb938e7e5f-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=fb03281c8d5b0fec5033bfdb938e7e5f-json"; sourceTree = "<group>"; };
+		0CD686C72F38E568001F7409 /* TARGET@v11_hash=fc1cf46e489676780ad93808a3cf3114-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=fc1cf46e489676780ad93808a3cf3114-json"; sourceTree = "<group>"; };
+		0CD686C82F38E568001F7409 /* TARGET@v11_hash=fd6b6ba02bbbaf372fff43311472d2f8-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "TARGET@v11_hash=fd6b6ba02bbbaf372fff43311472d2f8-json"; sourceTree = "<group>"; };
+		0CD686CA2F38E568001F7409 /* WORKSPACE@v11_hash=(null)_subobjects=4fb3f7219043cee321f700d20fa7ea37-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "WORKSPACE@v11_hash=(null)_subobjects=4fb3f7219043cee321f700d20fa7ea37-json"; sourceTree = "<group>"; };
+		0CD686CB2F38E568001F7409 /* WORKSPACE@v11_hash=(null)_subobjects=6d545db79e7031e62e0ae013697e112a-json */ = {isa = PBXFileReference; lastKnownFileType = text; path = "WORKSPACE@v11_hash=(null)_subobjects=6d545db79e7031e62e0ae013697e112a-json"; sourceTree = "<group>"; };
+		0CD686D62F38ECC0001F7409 /* Debug-HoursOfRest.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug-HoursOfRest.xcconfig"; sourceTree = "<group>"; };
+		0CD686D72F38ECCD001F7409 /* Release-Hours Of Rest.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release-Hours Of Rest.xcconfig"; sourceTree = "<group>"; };
+		0CD686D82F38ECDA001F7409 /* Profile-HoursOfRest.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Profile-HoursOfRest.xcconfig"; sourceTree = "<group>"; };
+		0CD686D92F38ED79001F7409 /* Release-HoursOfRest.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release-HoursOfRest.xcconfig"; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
 		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+		2C4E864B97EBAE76C61FD971 /* Pods-RunnerTests.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.profile.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.profile.xcconfig"; sourceTree = "<group>"; };
 		331C807B294A618700263BE5 /* RunnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTests.swift; sourceTree = "<group>"; };
 		331C8081294A63A400263BE5 /* RunnerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RunnerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
-		49CC5EFB313D96C6F4A83BB2 /* Pods-Runner.debug-inout.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug-inout.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug-inout.xcconfig"; sourceTree = "<group>"; };
+		63C477718B9D0662EEF6FB78 /* Pods-RunnerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.release.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.release.xcconfig"; sourceTree = "<group>"; };
+		655082CEA08B5884C6B7C630 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7AF751293585E5D35B8A7EEB /* libPods-Runner.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Runner.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
-		830CE14BA3F686CE87CDC788 /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		8AE28C607A8A89F17B682040 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
 		9740EEB31CF90195004384FC /* Generated.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Generated.xcconfig; path = Flutter/Generated.xcconfig; sourceTree = "<group>"; };
 		97C146EE1CF9000F007C117D /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -78,23 +156,17 @@
 		97C146FD1CF9000F007C117D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		97C147001CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		9E379D8D7858720BAE3DBAC7 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
-		D7D321F7E3F22C2FB9BB8676 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
+		9EFAC27EE190054EB684A68D /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
+		CE80CA37637C617A4F89554B /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
+		D8A0C488E34F0F7D4B7102EB /* Pods-RunnerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.debug.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		0C9FDDD32F37C1A5002EC66C /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0C9FDDD42F37C1A5002EC66C /* Pods_Runner.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		45868FF188C4C9C7F65AF8DF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				913D931BCAB4798D6B1D97A6 /* libPods-RunnerTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -102,21 +174,150 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CBF7AD682A5DEB4CCAE19368 /* Pods_Runner.framework in Frameworks */,
+				73FEE110942AD15A87205533 /* libPods-Runner.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0CD686732F38E568001F7409 /* project */ = {
+			isa = PBXGroup;
+			children = (
+				0CD686712F38E568001F7409 /* PROJECT@v11_mod=97011c44d81a3e1f458487b940654f7d_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json */,
+				0CD686722F38E568001F7409 /* PROJECT@v11_mod=dc25d1525f84d69fa938d548a7af8248_hash=bfdfe7dc352907fc980b868725387e98plugins=1OJSG6M1FOV3XYQCBH7Z29RZ0FPR9XDE1-json */,
+			);
+			path = project;
+			sourceTree = "<group>";
+		};
+		0CD686C92F38E568001F7409 /* target */ = {
+			isa = PBXGroup;
+			children = (
+				0CD686742F38E568001F7409 /* TARGET@v11_hash=0b822471467af308792178843d20e310-json */,
+				0CD686752F38E568001F7409 /* TARGET@v11_hash=1ae369a30db21e8ae8295b7bfe29eba2-json */,
+				0CD686762F38E568001F7409 /* TARGET@v11_hash=2bd0cd807b6b55f221f52256e248fc31-json */,
+				0CD686772F38E568001F7409 /* TARGET@v11_hash=2fd21401b1d32812ea22f4195f4b338d-json */,
+				0CD686782F38E568001F7409 /* TARGET@v11_hash=3ab8d399daae3ddb525bcdfcdfcf973c-json */,
+				0CD686792F38E568001F7409 /* TARGET@v11_hash=3ae39e6400aace30c222a5c4ca599ec7-json */,
+				0CD6867A2F38E568001F7409 /* TARGET@v11_hash=3e1ee28443e58a196370fb4c648dd2b7-json */,
+				0CD6867B2F38E568001F7409 /* TARGET@v11_hash=3f0c4965ae3a02b99184d701fa58d7b5-json */,
+				0CD6867C2F38E568001F7409 /* TARGET@v11_hash=4a30bc4c45e19c899c48eca85c0fdf44-json */,
+				0CD6867D2F38E568001F7409 /* TARGET@v11_hash=4a604d23b2635c7d873935b9f5fd2711-json */,
+				0CD6867E2F38E568001F7409 /* TARGET@v11_hash=4cb91e4d5e9418f97ad0ed2e6209f781-json */,
+				0CD6867F2F38E568001F7409 /* TARGET@v11_hash=5f9a9aaf43211d9a7da51cc1067c6f4b-json */,
+				0CD686802F38E568001F7409 /* TARGET@v11_hash=6bb103db3e928eccac182af4c7de85c2-json */,
+				0CD686812F38E568001F7409 /* TARGET@v11_hash=6beb964e80f16ab56bf18f5805f72c4d-json */,
+				0CD686822F38E568001F7409 /* TARGET@v11_hash=6c10c5e2879632899fe816b1ef765664-json */,
+				0CD686832F38E568001F7409 /* TARGET@v11_hash=6faa2d01288f3672aef9717a15706a5d-json */,
+				0CD686842F38E568001F7409 /* TARGET@v11_hash=07b35155e66c21e1e0644966a46837f8-json */,
+				0CD686852F38E568001F7409 /* TARGET@v11_hash=7cd0f373abe2de32600ec5ad67f8397f-json */,
+				0CD686862F38E568001F7409 /* TARGET@v11_hash=8ab688129942b839e791eaa856d115fb-json */,
+				0CD686872F38E568001F7409 /* TARGET@v11_hash=9cdcc072b9ff9cb1c260e013f6e61a0e-json */,
+				0CD686882F38E568001F7409 /* TARGET@v11_hash=9deecaf591b1b393687ab8846bea3322-json */,
+				0CD686892F38E568001F7409 /* TARGET@v11_hash=10a161ad6c17a739a587303b53790846-json */,
+				0CD6868A2F38E568001F7409 /* TARGET@v11_hash=13c35ef00f289f28d376d48d595a3ee8-json */,
+				0CD6868B2F38E568001F7409 /* TARGET@v11_hash=18aa699295304a080b1fcf5f57eae491-json */,
+				0CD6868C2F38E568001F7409 /* TARGET@v11_hash=28ae43ab11425c5f0e294f0b16b8e7ce-json */,
+				0CD6868D2F38E568001F7409 /* TARGET@v11_hash=38a9adc39b37bbc8f7924cd000be5899-json */,
+				0CD6868E2F38E568001F7409 /* TARGET@v11_hash=45cd7ba34ca9128a9156148ad4c27c8c-json */,
+				0CD6868F2F38E568001F7409 /* TARGET@v11_hash=55b964b35187e79f954c003a8b819e24-json */,
+				0CD686902F38E568001F7409 /* TARGET@v11_hash=61c844b3a26ee10e66e4b7c3f88fb116-json */,
+				0CD686912F38E568001F7409 /* TARGET@v11_hash=71a4aa7a3a7823a532da89636ff10b82-json */,
+				0CD686922F38E568001F7409 /* TARGET@v11_hash=302f6447a1e8e537743d30d71e1be1b4-json */,
+				0CD686932F38E568001F7409 /* TARGET@v11_hash=313b033a8e99a6e802964d0d0315dc3b-json */,
+				0CD686942F38E568001F7409 /* TARGET@v11_hash=317d87c55012660d8cd939f7af5c8936-json */,
+				0CD686952F38E568001F7409 /* TARGET@v11_hash=321e48eb05ebad0b5e5334f953feba68-json */,
+				0CD686962F38E568001F7409 /* TARGET@v11_hash=472e854538cd4cd21c9063071c3354ed-json */,
+				0CD686972F38E568001F7409 /* TARGET@v11_hash=548a234bfa79a342bc865fc773a67eb0-json */,
+				0CD686982F38E568001F7409 /* TARGET@v11_hash=762d7107164948876517129d07604891-json */,
+				0CD686992F38E568001F7409 /* TARGET@v11_hash=920a08c650c6195f448c335a8d80a01f-json */,
+				0CD6869A2F38E568001F7409 /* TARGET@v11_hash=26941cd4c752237ad0d79d213f6dce7d-json */,
+				0CD6869B2F38E568001F7409 /* TARGET@v11_hash=48011c9f18ff5bc47f89c790f2f9477d-json */,
+				0CD6869C2F38E568001F7409 /* TARGET@v11_hash=98121cac0d58a2b55c42da8264483195-json */,
+				0CD6869D2F38E568001F7409 /* TARGET@v11_hash=463844f1046b4d807a71520a12afa0de-json */,
+				0CD6869E2F38E568001F7409 /* TARGET@v11_hash=612882b997e49ea2058837340a0d64be-json */,
+				0CD6869F2F38E568001F7409 /* TARGET@v11_hash=1681498a92b960432161d52d71fa72b6-json */,
+				0CD686A02F38E568001F7409 /* TARGET@v11_hash=8496013b92fad36a8a798ae2e029d796-json */,
+				0CD686A12F38E568001F7409 /* TARGET@v11_hash=8714566fc9edbd9b6015211931843cee-json */,
+				0CD686A22F38E568001F7409 /* TARGET@v11_hash=9461052e6fe3612a8cc01fb025d1e451-json */,
+				0CD686A32F38E568001F7409 /* TARGET@v11_hash=88958880b9441baf0c0f4c815274b5a7-json */,
+				0CD686A42F38E568001F7409 /* TARGET@v11_hash=393130966415515dfcdf5c5798fabcd8-json */,
+				0CD686A52F38E568001F7409 /* TARGET@v11_hash=a1f4e3bb8090d18442911c2477b4a613-json */,
+				0CD686A62F38E568001F7409 /* TARGET@v11_hash=a2c19737e7f6fbd1ffb5abc4a3251c5a-json */,
+				0CD686A72F38E568001F7409 /* TARGET@v11_hash=a429091e372a1e1b618bbf554d5980d9-json */,
+				0CD686A82F38E568001F7409 /* TARGET@v11_hash=a265467302d9a4b1478da66ef58eae30-json */,
+				0CD686A92F38E568001F7409 /* TARGET@v11_hash=ab562de715893ab8ccf6359fb7319189-json */,
+				0CD686AA2F38E568001F7409 /* TARGET@v11_hash=ad3ece9fa29482914c21e6734067a08b-json */,
+				0CD686AB2F38E568001F7409 /* TARGET@v11_hash=ad898f9a7aef1111414fa0c253c67be8-json */,
+				0CD686AC2F38E568001F7409 /* TARGET@v11_hash=b19f560f93ea29d5d69ecf079bc48064-json */,
+				0CD686AD2F38E568001F7409 /* TARGET@v11_hash=ba584d0ed53d9f73ad83c0cc777fbf03-json */,
+				0CD686AE2F38E568001F7409 /* TARGET@v11_hash=bb235a3f105349e7d55173299244ca0d-json */,
+				0CD686AF2F38E568001F7409 /* TARGET@v11_hash=c0dd664f884891ac5b335170434f0a2c-json */,
+				0CD686B02F38E568001F7409 /* TARGET@v11_hash=c1b9fdf3cde846baf74cf1d9b84944a0-json */,
+				0CD686B12F38E568001F7409 /* TARGET@v11_hash=c3b14fd9ecb0e4ed7f9c93466c3bca2b-json */,
+				0CD686B22F38E568001F7409 /* TARGET@v11_hash=c2263d47389643da390c8beacb5c526c-json */,
+				0CD686B32F38E568001F7409 /* TARGET@v11_hash=cb38b768f90296109ec8b2abec7c4ae2-json */,
+				0CD686B42F38E568001F7409 /* TARGET@v11_hash=cf7c8510c8f53fd09264fd14562786fa-json */,
+				0CD686B52F38E568001F7409 /* TARGET@v11_hash=d9ab821a4f51b84878490ceae0c91bcc-json */,
+				0CD686B62F38E568001F7409 /* TARGET@v11_hash=d9bce19714d821229a4063d37908deae-json */,
+				0CD686B72F38E568001F7409 /* TARGET@v11_hash=d96da88211d7b812b5984d17d6c2d14e-json */,
+				0CD686B82F38E568001F7409 /* TARGET@v11_hash=d209d27c1302c650bf56fdf4a45f6aa8-json */,
+				0CD686B92F38E568001F7409 /* TARGET@v11_hash=d6308edf76078cc054aacae7b8572bf2-json */,
+				0CD686BA2F38E568001F7409 /* TARGET@v11_hash=d6209341b2be5263771a0589806bd6b2-json */,
+				0CD686BB2F38E568001F7409 /* TARGET@v11_hash=e3a2a4c6b6da0b12c8c51ad073e3a48b-json */,
+				0CD686BC2F38E568001F7409 /* TARGET@v11_hash=e51279b304ddbe239d623e56742481e5-json */,
+				0CD686BD2F38E568001F7409 /* TARGET@v11_hash=ed0181813d6beef1e23c6ab2f0c3c4d8-json */,
+				0CD686BE2F38E568001F7409 /* TARGET@v11_hash=ef23404e0e9397335c180f23ce206d69-json */,
+				0CD686BF2F38E568001F7409 /* TARGET@v11_hash=ef73819ebf2bb029524ede67ada158da-json */,
+				0CD686C02F38E568001F7409 /* TARGET@v11_hash=f6ac820ec609ec6e1435af3579cc1083-json */,
+				0CD686C12F38E568001F7409 /* TARGET@v11_hash=f6f5c796779f95bb95ac278f4c6d68d6-json */,
+				0CD686C22F38E568001F7409 /* TARGET@v11_hash=f8b0fc5fe02de6b326d02abcb20e3de7-json */,
+				0CD686C32F38E568001F7409 /* TARGET@v11_hash=f777c1e86ac5a776d1b9eda5cc5b172f-json */,
+				0CD686C42F38E568001F7409 /* TARGET@v11_hash=f20456bd36aeabf5beb4767295f56270-json */,
+				0CD686C52F38E568001F7409 /* TARGET@v11_hash=f69686c3ad0434038a829b3fdc7c0c45-json */,
+				0CD686C62F38E568001F7409 /* TARGET@v11_hash=fb03281c8d5b0fec5033bfdb938e7e5f-json */,
+				0CD686C72F38E568001F7409 /* TARGET@v11_hash=fc1cf46e489676780ad93808a3cf3114-json */,
+				0CD686C82F38E568001F7409 /* TARGET@v11_hash=fd6b6ba02bbbaf372fff43311472d2f8-json */,
+			);
+			path = target;
+			sourceTree = "<group>";
+		};
+		0CD686CC2F38E568001F7409 /* workspace */ = {
+			isa = PBXGroup;
+			children = (
+				0CD686CA2F38E568001F7409 /* WORKSPACE@v11_hash=(null)_subobjects=4fb3f7219043cee321f700d20fa7ea37-json */,
+				0CD686CB2F38E568001F7409 /* WORKSPACE@v11_hash=(null)_subobjects=6d545db79e7031e62e0ae013697e112a-json */,
+			);
+			path = workspace;
+			sourceTree = "<group>";
+		};
+		0CD686CD2F38E568001F7409 /* PIFCache */ = {
+			isa = PBXGroup;
+			children = (
+				0CD686732F38E568001F7409 /* project */,
+				0CD686C92F38E568001F7409 /* target */,
+				0CD686CC2F38E568001F7409 /* workspace */,
+			);
+			path = PIFCache;
+			sourceTree = "<group>";
+		};
+		0CD686CE2F38E568001F7409 /* XCBuildData */ = {
+			isa = PBXGroup;
+			children = (
+				0CD686CD2F38E568001F7409 /* PIFCache */,
+			);
+			path = XCBuildData;
+			sourceTree = "<group>";
+		};
 		1F6151959011F4310AA1C81F /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				D7D321F7E3F22C2FB9BB8676 /* Pods-Runner.debug.xcconfig */,
-				49CC5EFB313D96C6F4A83BB2 /* Pods-Runner.debug-inout.xcconfig */,
-				8AE28C607A8A89F17B682040 /* Pods-Runner.release.xcconfig */,
-				07FD95254CB4EA7E9BCA34CC /* Pods-Runner.release-inout.xcconfig */,
-				9E379D8D7858720BAE3DBAC7 /* Pods-Runner.profile.xcconfig */,
+				655082CEA08B5884C6B7C630 /* Pods-Runner.debug.xcconfig */,
+				9EFAC27EE190054EB684A68D /* Pods-Runner.release.xcconfig */,
+				CE80CA37637C617A4F89554B /* Pods-Runner.profile.xcconfig */,
+				D8A0C488E34F0F7D4B7102EB /* Pods-RunnerTests.debug.xcconfig */,
+				63C477718B9D0662EEF6FB78 /* Pods-RunnerTests.release.xcconfig */,
+				2C4E864B97EBAE76C61FD971 /* Pods-RunnerTests.profile.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -129,10 +330,11 @@
 			path = RunnerTests;
 			sourceTree = "<group>";
 		};
-		7DB15CD487CC351782B1B953 /* Frameworks */ = {
+		422A0A9D81E5F2F1B0B7E056 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				830CE14BA3F686CE87CDC788 /* Pods_Runner.framework */,
+				7AF751293585E5D35B8A7EEB /* libPods-Runner.a */,
+				0B3F9AB7EB8AF1C9E0065361 /* libPods-RunnerTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -156,8 +358,13 @@
 				97C146EF1CF9000F007C117D /* Products */,
 				331C8082294A63A400263BE5 /* RunnerTests */,
 				1F6151959011F4310AA1C81F /* Pods */,
-				7DB15CD487CC351782B1B953 /* Frameworks */,
 				0C9FDDE42F37C1A5002EC66C /* Runner copy-Info.plist */,
+				0CD686CE2F38E568001F7409 /* XCBuildData */,
+				0CD686D62F38ECC0001F7409 /* Debug-HoursOfRest.xcconfig */,
+				0CD686D72F38ECCD001F7409 /* Release-Hours Of Rest.xcconfig */,
+				0CD686D82F38ECDA001F7409 /* Profile-HoursOfRest.xcconfig */,
+				0CD686D92F38ED79001F7409 /* Release-HoursOfRest.xcconfig */,
+				422A0A9D81E5F2F1B0B7E056 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -166,7 +373,6 @@
 			children = (
 				97C146EE1CF9000F007C117D /* Runner.app */,
 				331C8081294A63A400263BE5 /* RunnerTests.xctest */,
-				0C9FDDE32F37C1A5002EC66C /* Crew List.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -189,32 +395,11 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0C9FDDCD2F37C1A5002EC66C /* Crew List */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 0C9FDDDD2F37C1A5002EC66C /* Build configuration list for PBXNativeTarget "Crew List" */;
-			buildPhases = (
-				0C9FDDCE2F37C1A5002EC66C /* [CP] Check Pods Manifest.lock */,
-				0C9FDDCF2F37C1A5002EC66C /* Run Script */,
-				0C9FDDD02F37C1A5002EC66C /* Sources */,
-				0C9FDDD32F37C1A5002EC66C /* Frameworks */,
-				0C9FDDD52F37C1A5002EC66C /* Resources */,
-				0C9FDDDA2F37C1A5002EC66C /* Embed Frameworks */,
-				0C9FDDDB2F37C1A5002EC66C /* Thin Binary */,
-				0C9FDDDC2F37C1A5002EC66C /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "Crew List";
-			productName = Runner;
-			productReference = 0C9FDDE32F37C1A5002EC66C /* Crew List.app */;
-			productType = "com.apple.product-type.application";
-		};
 		331C8080294A63A400263BE5 /* RunnerTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 331C8087294A63A400263BE5 /* Build configuration list for PBXNativeTarget "RunnerTests" */;
 			buildPhases = (
+				12C50D1115A4243D390AD152 /* [CP] Check Pods Manifest.lock */,
 				331C807D294A63A400263BE5 /* Sources */,
 				331C807F294A63A400263BE5 /* Resources */,
 				45868FF188C4C9C7F65AF8DF /* Frameworks */,
@@ -233,14 +418,14 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
 			buildPhases = (
-				1E5C358D5EE9197FBCF9468E /* [CP] Check Pods Manifest.lock */,
+				EC51C72A548CCA659290E759 /* [CP] Check Pods Manifest.lock */,
 				9740EEB61CF901F6004384FC /* Run Script */,
 				97C146EA1CF9000F007C117D /* Sources */,
 				97C146EB1CF9000F007C117D /* Frameworks */,
 				97C146EC1CF9000F007C117D /* Resources */,
 				9705A1C41CF9048500538489 /* Embed Frameworks */,
 				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
-				2705A29459A0B18A12FC9488 /* [CP] Copy Pods Resources */,
+				1F3B1DD4FDCE13FA4746B1C5 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -286,23 +471,11 @@
 			targets = (
 				97C146ED1CF9000F007C117D /* Runner */,
 				331C8080294A63A400263BE5 /* RunnerTests */,
-				0C9FDDCD2F37C1A5002EC66C /* Crew List */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		0C9FDDD52F37C1A5002EC66C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0C9FDDD62F37C1A5002EC66C /* LaunchScreen.storyboard in Resources */,
-				0C9FDDD72F37C1A5002EC66C /* AppFrameworkInfo.plist in Resources */,
-				0C9FDDD82F37C1A5002EC66C /* Assets.xcassets in Resources */,
-				0C9FDDD92F37C1A5002EC66C /* Main.storyboard in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		331C807F294A63A400263BE5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -314,6 +487,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0C425D292F391F6A0006EC3E /* Assets.xcassets in Resources */,
 				97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */,
 				3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */,
 				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
@@ -323,7 +497,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		0C9FDDCE2F37C1A5002EC66C /* [CP] Check Pods Manifest.lock */ = {
+		12C50D1115A4243D390AD152 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -338,45 +512,14 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-RunnerTests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		0C9FDDCF2F37C1A5002EC66C /* Run Script */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "Run Script";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
-		};
-		0C9FDDDB2F37C1A5002EC66C /* Thin Binary */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}",
-			);
-			name = "Thin Binary";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" embed_and_thin";
-		};
-		0C9FDDDC2F37C1A5002EC66C /* [CP] Copy Pods Resources */ = {
+		1F3B1DD4FDCE13FA4746B1C5 /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -384,56 +527,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		1E5C358D5EE9197FBCF9468E /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		2705A29459A0B18A12FC9488 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Runner/Pods-Runner-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -471,18 +567,31 @@
 			shellPath = /bin/sh;
 			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
 		};
+		EC51C72A548CCA659290E759 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0C9FDDD02F37C1A5002EC66C /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0C9FDDD12F37C1A5002EC66C /* AppDelegate.swift in Sources */,
-				0C9FDDD22F37C1A5002EC66C /* GeneratedPluginRegistrant.m in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		331C807D294A63A400263BE5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -530,392 +639,12 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		0C2A63082F3699E5003DB773 /* Debug-InOut */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				MTL_ENABLE_DEBUG_INFO = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = "Debug-InOut";
-		};
-		0C2A63092F3699E5003DB773 /* Debug-InOut */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = Runner/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "In Out";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = "Debug-InOut";
-		};
-		0C2A630A2F3699E5003DB773 /* Debug-InOut */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.flutterIsmApp.RunnerTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Runner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Runner";
-			};
-			name = "Debug-InOut";
-		};
-		0C2A630B2F369A01003DB773 /* Release-InOut */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				SDKROOT = iphoneos;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = "Release-InOut";
-		};
-		0C2A630C2F369A01003DB773 /* Release-InOut */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = Runner/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "In Out";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = "Release-InOut";
-		};
-		0C2A630D2F369A01003DB773 /* Release-InOut */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.flutterIsmApp.RunnerTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Runner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Runner";
-			};
-			name = "Release-InOut";
-		};
-		0C9FDDDE2F37C1A5002EC66C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Crew List";
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = "Runner copy-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Crew List";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Debug;
-		};
-		0C9FDDDF2F37C1A5002EC66C /* Debug-InOut */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Crew List";
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = "Runner copy-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Crew List";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = "Debug-InOut";
-		};
-		0C9FDDE02F37C1A5002EC66C /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Crew List";
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = "Runner copy-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Crew List";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Release;
-		};
-		0C9FDDE12F37C1A5002EC66C /* Release-InOut */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Crew List";
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = "Runner copy-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Crew List";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = "Release-InOut";
-		};
-		0C9FDDE22F37C1A5002EC66C /* Profile */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Crew List";
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
-				DEVELOPMENT_TEAM = RA9FLC36JY;
-				ENABLE_BITCODE = NO;
-				EXCLUDED_ARCHS = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
-				INFOPLIST_FILE = "Runner copy-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Crew List";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
-				SWIFT_VERSION = 5.0;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Profile;
-		};
 		249021D3217E4FDB00AE95B9 /* Profile */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CD686D82F38ECDA001F7409 /* Profile-HoursOfRest.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
@@ -966,9 +695,10 @@
 		};
 		249021D4217E4FDB00AE95B9 /* Profile */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = CE80CA37637C617A4F89554B /* Pods-Runner.profile.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-HoR";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
@@ -980,7 +710,7 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
 				INFOPLIST_FILE = Runner/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "In Out";
+				INFOPLIST_KEY_CFBundleDisplayName = "Hours Of Rest";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -988,7 +718,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.HoursOfRest.ismapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
@@ -1000,6 +730,7 @@
 		};
 		331C8088294A63A400263BE5 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D8A0C488E34F0F7D4B7102EB /* Pods-RunnerTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -1017,6 +748,7 @@
 		};
 		331C8089294A63A400263BE5 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 63C477718B9D0662EEF6FB78 /* Pods-RunnerTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -1032,6 +764,7 @@
 		};
 		331C808A294A63A400263BE5 /* Profile */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C4E864B97EBAE76C61FD971 /* Pods-RunnerTests.profile.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -1047,9 +780,10 @@
 		};
 		97C147031CF9000F007C117D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CD686D62F38ECC0001F7409 /* Debug-HoursOfRest.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
@@ -1106,9 +840,10 @@
 		};
 		97C147041CF9000F007C117D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CD686D92F38ED79001F7409 /* Release-HoursOfRest.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
 				CLANG_CXX_LIBRARY = "libc++";
@@ -1161,9 +896,10 @@
 		};
 		97C147061CF9000F007C117D /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			baseConfigurationReference = 655082CEA08B5884C6B7C630 /* Pods-Runner.debug.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-HoR";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
@@ -1174,7 +910,7 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
 				INFOPLIST_FILE = Runner/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "In Out";
+				INFOPLIST_KEY_CFBundleDisplayName = "Hours Of Rest";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1182,7 +918,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.HoursOfRest.ismapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
@@ -1195,9 +931,10 @@
 		};
 		97C147071CF9000F007C117D /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9EFAC27EE190054EB684A68D /* Pods-Runner.release.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-HoR";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = "AppIcon-HoR";
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
@@ -1208,7 +945,7 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited)";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited)";
 				INFOPLIST_FILE = Runner/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "In Out";
+				INFOPLIST_KEY_CFBundleDisplayName = "Hours Of Rest";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1216,7 +953,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.1.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.ismapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lirmarine.HoursOfRest.ismapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
@@ -1229,25 +966,11 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0C9FDDDD2F37C1A5002EC66C /* Build configuration list for PBXNativeTarget "Crew List" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				0C9FDDDE2F37C1A5002EC66C /* Debug */,
-				0C9FDDDF2F37C1A5002EC66C /* Debug-InOut */,
-				0C9FDDE02F37C1A5002EC66C /* Release */,
-				0C9FDDE12F37C1A5002EC66C /* Release-InOut */,
-				0C9FDDE22F37C1A5002EC66C /* Profile */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		331C8087294A63A400263BE5 /* Build configuration list for PBXNativeTarget "RunnerTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				331C8088294A63A400263BE5 /* Debug */,
-				0C2A630A2F3699E5003DB773 /* Debug-InOut */,
 				331C8089294A63A400263BE5 /* Release */,
-				0C2A630D2F369A01003DB773 /* Release-InOut */,
 				331C808A294A63A400263BE5 /* Profile */,
 			);
 			defaultConfigurationIsVisible = 0;
@@ -1257,9 +980,7 @@
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				97C147031CF9000F007C117D /* Debug */,
-				0C2A63082F3699E5003DB773 /* Debug-InOut */,
 				97C147041CF9000F007C117D /* Release */,
-				0C2A630B2F369A01003DB773 /* Release-InOut */,
 				249021D3217E4FDB00AE95B9 /* Profile */,
 			);
 			defaultConfigurationIsVisible = 0;
@@ -1269,9 +990,7 @@
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				97C147061CF9000F007C117D /* Debug */,
-				0C2A63092F3699E5003DB773 /* Debug-InOut */,
 				97C147071CF9000F007C117D /* Release */,
-				0C2A630C2F369A01003DB773 /* Release-InOut */,
 				249021D4217E4FDB00AE95B9 /* Profile */,
 			);
 			defaultConfigurationIsVisible = 0;

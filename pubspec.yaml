@@ -2,7 +2,7 @@ name: flutter_ism_app
 description: "A new Flutter project."
 publish_to: 'none'
 
-version: 1.0.0+1
+version: 1.0.0+25
 
 environment:
   sdk: ^3.10.1
@@ -44,9 +44,10 @@ flutter:
     - assets/logos/in_out_logo.png
     - assets/app_icons/in_out_app_icon_1024.png
     - assets/app_icons/crew_list_app_icon.png
+    - assets/app_icons/HoR_app_icon.png
 
 flutter_icons:
   android: true
-  ios: true
-  image_path: "assets/app_icons/crew_list_app_icon.png"
+  ios: "AppIcon-HoR"
+  image_path: "assets/app_icons/HoR_app_icon.png"
   remove_alpha_ios: true
