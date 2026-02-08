@@ -19,6 +19,7 @@ import 'package:printing/printing.dart';
 import '../../core/boat_artwork/boat_artwork_repo.dart';
 import '../../core/boat_particulars/boat_particulars_repo.dart';
 import '../../core/signatures/signature_repo.dart';
+import '../../core/current_user.dart';
 
 import 'hours_of_rest_models.dart';
 
@@ -138,7 +139,12 @@ class HoursOfRestPdfExporter {
     );
 
     final typed = (SignatureRepo.instance.typedName ?? "").trim();
-    final safeCrewName = typed.isNotEmpty ? typed : submission.userName.trim();
+    final fromSubmission = submission.userName.trim();
+    final fromCurrentUser = CurrentUser.instance.displayName.trim();
+
+    final safeCrewName = typed.isNotEmpty
+        ? typed
+        : (fromSubmission.isNotEmpty ? fromSubmission : fromCurrentUser);
 
     final pdf = pw.Document();
 

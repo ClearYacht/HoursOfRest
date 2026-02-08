@@ -26,6 +26,15 @@ class _SignatureSettingsScreenState extends State<SignatureSettingsScreen> {
         .loadForCurrentUser(); // per-user, safe to call repeatedly
   }
 
+  final TextEditingController _typedNameCtrl = TextEditingController();
+  bool _loadedTypedName = false;
+
+  @override
+  void dispose() {
+    _typedNameCtrl.dispose();
+    super.dispose();
+  }
+
   Future<void> _pickSignature() async {
     try {
       final res = await FilePicker.platform.pickFiles(
@@ -106,11 +115,18 @@ class _SignatureSettingsScreenState extends State<SignatureSettingsScreen> {
         builder: (context, _) {
           final sigPath = SignatureRepo.instance.path;
 
+          final typedName = SignatureRepo.instance.typedName ?? "";
+
+          if (!_loadedTypedName) {
+            _typedNameCtrl.text = typedName;
+            _loadedTypedName = true;
+          }
+
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [
               Text(
-                "Signature for ${user.displayName}",
+                "Signature for ${(SignatureRepo.instance.typedName ?? user.displayName).trim()}",
                 style: const TextStyle(fontWeight: FontWeight.w900),
               ),
               const SizedBox(height: 6),
@@ -123,6 +139,24 @@ class _SignatureSettingsScreenState extends State<SignatureSettingsScreen> {
                 ),
               ),
               const SizedBox(height: 12),
+              const SizedBox(height: 12),
+              Text(
+                "Typed name (shown under signature in PDFs)",
+                style: const TextStyle(fontWeight: FontWeight.w900),
+              ),
+              const SizedBox(height: 6),
+              TextField(
+                controller: _typedNameCtrl,
+                textCapitalization: TextCapitalization.words,
+                decoration: const InputDecoration(
+                  hintText: "e.g. John Smith",
+                  border: OutlineInputBorder(),
+                ),
+                onChanged: (v) async {
+                  // save immediately per keystroke (simple + reliable)
+                  await SignatureRepo.instance.setTypedNameForCurrentUser(v);
+                },
+              ),
               _previewBox(
                 sigPath,
                 onTap: () async {

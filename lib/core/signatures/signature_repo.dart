@@ -13,9 +13,12 @@ class SignatureRepo extends ChangeNotifier {
   static final SignatureRepo instance = SignatureRepo._();
 
   static const _kSigPathPrefix = "signature.path."; // + userKey
+  static const _kTypedNamePrefix = "signature.typedName."; // + userKey
 
   String? _path;
   String? get path => _path;
+  String? _typedName;
+  String? get typedName => _typedName;
 
   bool get hasSignature =>
       _path != null && _path!.trim().isNotEmpty && File(_path!).existsSync();
@@ -44,8 +47,27 @@ class SignatureRepo extends ChangeNotifier {
 
   Future<void> loadForCurrentUser() async {
     final prefs = await SharedPreferences.getInstance();
-    final key = "$_kSigPathPrefix${_userKey()}";
-    _path = prefs.getString(key);
+
+    final userKey = _userKey();
+    _path = prefs.getString("$_kSigPathPrefix$userKey");
+    _typedName = prefs.getString("$_kTypedNamePrefix$userKey");
+
+    notifyListeners();
+  }
+
+  Future<void> setTypedNameForCurrentUser(String name) async {
+    final prefs = await SharedPreferences.getInstance();
+    final key = "$_kTypedNamePrefix${_userKey()}";
+
+    final v = name.trim();
+    _typedName = v.isEmpty ? null : v;
+
+    if (_typedName == null) {
+      await prefs.remove(key);
+    } else {
+      await prefs.setString(key, _typedName!);
+    }
+
     notifyListeners();
   }
 
@@ -62,6 +84,23 @@ class SignatureRepo extends ChangeNotifier {
 
     // Copy into app storage (iOS picker paths can be temporary)
     final copied = await src.copy(destPath);
+
+    Future<void> setTypedNameForCurrentUser(String? name) async {
+      final prefs = await SharedPreferences.getInstance();
+      final key = "$_kTypedNamePrefix${_userKey()}";
+
+      final cleaned = (name ?? "").trim();
+
+      if (cleaned.isEmpty) {
+        _typedName = null;
+        await prefs.remove(key);
+      } else {
+        _typedName = cleaned;
+        await prefs.setString(key, cleaned);
+      }
+
+      notifyListeners();
+    }
 
     // Delete old file (avoid junk buildup)
     await _deleteIfExists(_path);
@@ -93,11 +132,16 @@ class SignatureRepo extends ChangeNotifier {
 
   Future<void> clearForCurrentUser() async {
     final prefs = await SharedPreferences.getInstance();
-    final key = "$_kSigPathPrefix${_userKey()}";
+    final userKey = _userKey();
 
     await _deleteIfExists(_path);
+
     _path = null;
-    await prefs.remove(key);
+    _typedName = null;
+
+    await prefs.remove("$_kSigPathPrefix$userKey");
+    await prefs.remove("$_kTypedNamePrefix$userKey");
+
     notifyListeners();
   }
 

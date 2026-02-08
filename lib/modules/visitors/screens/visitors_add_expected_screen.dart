@@ -48,6 +48,7 @@ class _VisitorsAddExpectedScreenState extends State<VisitorsAddExpectedScreen> {
               surname: "",
               nationality: "",
               dateOfBirth: null,
+              passportNumber: "",
               department: Department.deck,
               position: "Captain",
               certificateLevel: "",
