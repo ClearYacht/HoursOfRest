@@ -17,6 +17,7 @@ class ExpectedVisitor {
   /// Optional doc fields (filled on arrival)
   final String? documentNumber;
   final String? nationality;
+  final String? idImagePath; // local file path to saved ID image
 
   final VisitorStatus status;
 
@@ -29,6 +30,7 @@ class ExpectedVisitor {
     required this.expectedTo,
     required this.responsibleDisplayName,
     required this.status,
+    this.idImagePath,
     this.documentNumber,
     this.nationality,
   });
@@ -42,6 +44,7 @@ class ExpectedVisitor {
     String? responsibleDisplayName,
     String? documentNumber,
     String? nationality,
+    String? idImagePath,
     VisitorStatus? status,
   }) {
     return ExpectedVisitor(
@@ -55,6 +58,7 @@ class ExpectedVisitor {
           responsibleDisplayName ?? this.responsibleDisplayName,
       documentNumber: documentNumber ?? this.documentNumber,
       nationality: nationality ?? this.nationality,
+      idImagePath: idImagePath ?? this.idImagePath,
       status: status ?? this.status,
     );
   }

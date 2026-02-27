@@ -6,6 +6,8 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
+import 'package:path/path.dart' as p;
+import 'package:path_provider/path_provider.dart';
 
 import '../visitors_repo.dart';
 
@@ -24,6 +26,7 @@ class _VisitorsArrivalScanScreenState extends State<VisitorsArrivalScanScreen> {
   final _nationality = TextEditingController();
 
   File? _image;
+  String? _savedIdImagePath;
   bool _busy = false;
 
   @override
@@ -161,6 +164,7 @@ class _VisitorsArrivalScanScreenState extends State<VisitorsArrivalScanScreen> {
                         nationality: _nationality.text.trim().isEmpty
                             ? null
                             : _nationality.text.trim(),
+                        idImagePath: _savedIdImagePath, // ✅ new
                       );
                       Navigator.of(context).pop(true);
                     },
@@ -247,10 +251,28 @@ class _VisitorsArrivalScanScreenState extends State<VisitorsArrivalScanScreen> {
       if (x == null) return;
 
       final file = File(x.path);
-      setState(() => _image = file);
+
+      // ✅ Persist into app Documents so we can view it later
+      final docs = await getApplicationDocumentsDirectory();
+      final idsDir = Directory(p.join(docs.path, 'visitor_ids'));
+      if (!idsDir.existsSync()) {
+        idsDir.createSync(recursive: true);
+      }
+
+      final destPath = p.join(
+        idsDir.path,
+        '${widget.visitorId}_${DateTime.now().millisecondsSinceEpoch}.jpg',
+      );
+
+      final saved = await file.copy(destPath);
+
+      setState(() {
+        _image = saved;
+        _savedIdImagePath = saved.path;
+      });
 
       // OCR
-      final input = InputImage.fromFile(file);
+      final input = InputImage.fromFile(saved);
       final recognizer = TextRecognizer(script: TextRecognitionScript.latin);
       final result = await recognizer.processImage(input);
       await recognizer.close();

@@ -43,6 +43,7 @@ class VisitorsRepo extends ChangeNotifier {
     required String id,
     String? documentNumber,
     String? nationality,
+    String? idImagePath, // ✅ new
   }) {
     final idx = _visitors.indexWhere((v) => v.id == id);
     if (idx == -1) return;
@@ -51,6 +52,7 @@ class VisitorsRepo extends ChangeNotifier {
       status: VisitorStatus.onboard,
       documentNumber: documentNumber,
       nationality: nationality,
+      idImagePath: idImagePath, // ✅ new
     );
 
     notifyListeners();

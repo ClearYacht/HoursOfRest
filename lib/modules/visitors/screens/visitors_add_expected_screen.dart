@@ -4,8 +4,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 
-import '../../crew_list/crew_list_models.dart';
-import '../../crew_list/crew_list_repo.dart';
+import '../../crew_sign_in_out/crew_sign_in_out_repo.dart';
 
 import '../models/visitor_models.dart';
 import '../visitors_repo.dart';
@@ -33,31 +32,29 @@ class _VisitorsAddExpectedScreenState extends State<VisitorsAddExpectedScreen> {
   @override
   void initState() {
     super.initState();
-    // TEMP seed (your dev crew list)
-    CrewListRepo.instance.ensureSeeded();
 
-    // Default responsible = first Captain/HOD we find (safe fallback)
-    final crew = CrewListRepo.instance.getAll(includeInactive: false);
-    final candidate = crew.firstWhere(
-      (c) => c.position == "Captain" || c.position.contains("Chief"),
-      orElse: () => crew.isNotEmpty
-          ? crew.first
-          : CrewMember(
-              id: "tmp",
-              firstName: "Captain",
-              surname: "",
-              nationality: "",
-              dateOfBirth: null,
-              department: Department.deck,
-              position: "Captain",
-              certificateLevel: "",
-              isActive: true,
-              isOnBoard: true,
-              isOnLeave: false,
-              notes: "",
-            ),
-    );
-    _responsible = candidate.fullName;
+    // Pull responsible people from the kiosk crew list (same as In/Out board)
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await CrewSignInOutRepo.instance.ensureKioskLoaded();
+      if (!mounted) return;
+
+      final crew = CrewSignInOutRepo.instance.eligibleCrew();
+
+      // Default responsible:
+      // 1) Captain / Chief
+      // 2) else first eligible
+      // 3) else null (UI will show empty)
+      String? candidate;
+      if (crew.isNotEmpty) {
+        final best = crew.firstWhere(
+          (c) => c.position == "Captain" || c.position.contains("Chief"),
+          orElse: () => crew.first,
+        );
+        candidate = best.fullName;
+      }
+
+      setState(() => _responsible = candidate);
+    });
   }
 
   @override
@@ -70,7 +67,7 @@ class _VisitorsAddExpectedScreenState extends State<VisitorsAddExpectedScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final crew = CrewListRepo.instance.getAll(includeInactive: false);
+    final crew = CrewSignInOutRepo.instance.eligibleCrew();
 
     return Stack(
       children: [
@@ -137,19 +134,44 @@ class _VisitorsAddExpectedScreenState extends State<VisitorsAddExpectedScreen> {
                         ),
                         const SizedBox(height: 12),
 
-                        _kioskDropdown(
-                          value: _responsible,
-                          label: "Responsible person",
-                          items: crew
-                              .map(
-                                (c) => DropdownMenuItem(
-                                  value: c.fullName,
-                                  child: Text("${c.position} — ${c.fullName}"),
-                                ),
-                              )
-                              .toList(),
-                          onChanged: (v) => setState(() => _responsible = v),
-                        ),
+                        if (crew.isEmpty)
+                          Container(
+                            width: double.infinity,
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 14,
+                            ),
+                            decoration: BoxDecoration(
+                              color: Colors.white.withOpacity(0.06),
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(
+                                color: Colors.white.withOpacity(0.18),
+                              ),
+                            ),
+                            child: const Text(
+                              "No crew added yet. Open Setup on the In/Out board to add crew.",
+                              style: TextStyle(
+                                color: Colors.white70,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          )
+                        else
+                          _kioskDropdown(
+                            value: _responsible,
+                            label: "Responsible person",
+                            items: crew
+                                .map(
+                                  (c) => DropdownMenuItem(
+                                    value: c.fullName,
+                                    child: Text(
+                                      "${c.position} — ${c.fullName}",
+                                    ),
+                                  ),
+                                )
+                                .toList(),
+                            onChanged: (v) => setState(() => _responsible = v),
+                          ),
 
                         const SizedBox(height: 12),
 

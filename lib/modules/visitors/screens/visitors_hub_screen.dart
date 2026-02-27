@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import '../visitors_repo.dart';
 import 'visitors_add_expected_screen.dart';
 import 'visitors_arrival_scan_screen.dart';
+import 'visitors_id_document_screen.dart';
 
 class VisitorsHubScreen extends StatefulWidget {
   const VisitorsHubScreen({super.key});
@@ -68,7 +69,6 @@ class _VisitorsHubScreenState extends State<VisitorsHubScreen> {
                           ? "No visitors currently onboard."
                           : null,
                     ),
-
                     if (onboard.isNotEmpty) ...[
                       const SizedBox(height: 10),
                       for (final v in onboard)
@@ -78,21 +78,52 @@ class _VisitorsHubScreenState extends State<VisitorsHubScreen> {
                               horizontal: 12,
                               vertical: 6,
                             ),
-                            leading: const Icon(
-                              Icons.badge,
-                              color: Colors.white70,
+
+                            // ✅ LEFT BUTTON: view saved ID document
+                            leading: IconButton(
+                              tooltip: "View saved ID document",
+                              icon: const Icon(
+                                Icons.badge,
+                                color: Colors.white70,
+                              ),
+                              onPressed: () {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(
+                                    builder: (_) => VisitorsIdDocumentScreen(
+                                      visitorId: v.id,
+                                    ),
+                                  ),
+                                );
+                              },
                             ),
-                            title: Text(
-                              v.fullName,
-                              style: const TextStyle(
-                                color: Colors.white,
-                                fontWeight: FontWeight.w800,
+
+                            // ✅ Tap name also opens the ID document (nice UX)
+                            title: GestureDetector(
+                              behavior: HitTestBehavior.opaque,
+                              onTap: () {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(
+                                    builder: (_) => VisitorsIdDocumentScreen(
+                                      visitorId: v.id,
+                                    ),
+                                  ),
+                                );
+                              },
+                              child: Text(
+                                v.fullName,
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w800,
+                                ),
                               ),
                             ),
+
                             subtitle: Text(
                               "${v.company} • ${v.purpose}",
                               style: const TextStyle(color: Colors.white70),
                             ),
+
+                            // ✅ RIGHT BUTTON stays: Conclude
                             trailing: TextButton(
                               style: TextButton.styleFrom(
                                 foregroundColor: Colors.white,
@@ -119,7 +150,6 @@ class _VisitorsHubScreenState extends State<VisitorsHubScreen> {
                           ? "No expected visitors."
                           : null,
                     ),
-
                     if (expected.isNotEmpty) ...[
                       const SizedBox(height: 10),
                       for (final v in expected)

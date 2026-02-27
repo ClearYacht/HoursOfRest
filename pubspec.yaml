@@ -17,7 +17,6 @@ dependencies:
   shared_preferences: ^2.2.3
   smb_connect: ^0.0.9
   uuid: ^4.5.0
-  document_scanner: any
   google_mlkit_text_recognition: ^0.15.0
   pdf: ^3.11.3
   printing: ^5.14.2
@@ -27,11 +26,17 @@ dependencies:
   image_picker: ^1.1.2
 
 dev_dependencies:
-  flutter_test:
-    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  ios: true
+  android: false
+  image_path: "assets/app_icons/in_out_app_icon_1024.png"
+  remove_alpha_ios: true
+  ios_assets_folder: "ios/Runner/Assets.xcassets"
+  ios_app_icon_name: "AppIcon-InOut"
 
   flutter_lints: ^6.0.0
-  flutter_launcher_icons: ^0.13.1
 
 flutter:
   uses-material-design: true
@@ -43,9 +48,3 @@ flutter:
     - assets/fonts/NotoSans-Bold.ttf
     - assets/logos/in_out_logo.png
     - assets/app_icons/in_out_app_icon_1024.png
-
-flutter_icons:
-  android: true
-  ios: true
-  image_path: "assets/icon/clear_yacht_icon_trimmed.png"
-  remove_alpha_ios: true
