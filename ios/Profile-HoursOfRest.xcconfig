@@ -1,5 +1,5 @@
-#include "Pods/Target Support Files/Pods-Runner/Pods-Runner.profile-hoursofrest.xcconfig"
-#include "Flutter/Release.xcconfig"
+#include "Pods/Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"
+#include "Flutter/Generated.xcconfig"
 
 FLUTTER_TARGET=lib/apps/hours_of_rest/main_hours_of_rest.dart
 FLUTTER_BUILD_MODE=profile
